@@ -1,6 +1,6 @@
 # G-DTE: Hierarchical Classification of Transposable Elements
 
-Code and datasets for the paper **"Hierarchical Classification of Transposable Elements using Deep Tree Ensembles"** (WCCI 2026).
+Code and datasets for the paper **"Global Deep-Tree Ensembles with Leaf Embeddings for Hierarchical Classification of Transposable Elements"** (BRACIS 2026).
 
 ## Repository Structure
 
